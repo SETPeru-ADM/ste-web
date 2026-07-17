@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="STE Tech Background v1.0">
+  <defs>
+    <linearGradient id="steBase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061B35"/>
+      <stop offset="48%" stop-color="#0A1F44"/>
+      <stop offset="100%" stop-color="#0072CE"/>
+    </linearGradient>
+
+    <radialGradient id="steGlow" cx="68%" cy="35%" r="58%">
+      <stop offset="0%" stop-color="#00AEEF" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#0072CE" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#061B35" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="hexGrid" width="120" height="104" patternUnits="userSpaceOnUse" patternTransform="translate(20 10)">
+      <path d="M30 2 L90 2 L120 52 L90 102 L30 102 L0 52 Z" fill="none" stroke="#BFE9FF" stroke-width="1" opacity="0.035"/>
+    </pattern>
+
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base background -->
+  <rect width="1600" height="900" fill="url(#steBase)"/>
+  <rect width="1600" height="900" fill="url(#steGlow)"/>
+  <rect width="1600" height="900" fill="url(#hexGrid)" opacity="0.65"/>
+
+  <!-- Large transparent hexagons -->
+  <g fill="none" stroke="#BFE9FF" stroke-width="1.2" opacity="0.055">
+    <path d="M1080 105 L1220 105 L1290 226 L1220 347 L1080 347 L1010 226 Z"/>
+    <path d="M1180 560 L1335 560 L1412 694 L1335 828 L1180 828 L1103 694 Z"/>
+    <path d="M120 520 L260 520 L330 641 L260 762 L120 762 L50 641 Z"/>
+    <path d="M365 90 L485 90 L545 194 L485 298 L365 298 L305 194 Z"/>
+  </g>
+
+  <!-- Network lines -->
+  <g stroke="#BFE9FF" stroke-width="1" stroke-linecap="round" opacity="0.09">
+    <path d="M80 175 L175 135 L285 190 L370 140 L475 205 L565 175"/>
+    <path d="M175 135 L215 280 L335 315 L475 205"/>
+    <path d="M60 640 L165 575 L285 650 L420 590 L560 660"/>
+    <path d="M165 575 L255 470 L420 590 L485 455"/>
+    <path d="M920 185 L1040 120 L1170 205 L1280 155 L1460 245"/>
+    <path d="M1040 120 L1105 315 L1240 335 L1460 245"/>
+    <path d="M830 675 L980 600 L1115 680 L1260 610 L1450 705"/>
+    <path d="M980 600 L1065 480 L1260 610 L1340 495"/>
+    <path d="M640 340 L760 280 L890 370 L1015 310"/>
+    <path d="M725 520 L860 450 L990 535 L1140 470"/>
+  </g>
+
+  <!-- Nodes -->
+  <g fill="#D9F4FF" filter="url(#softGlow)" opacity="0.28">
+    <circle cx="80" cy="175" r="2.2"/><circle cx="175" cy="135" r="2.1"/><circle cx="285" cy="190" r="1.8"/><circle cx="370" cy="140" r="2"/><circle cx="475" cy="205" r="2.1"/><circle cx="565" cy="175" r="1.7"/>
+    <circle cx="215" cy="280" r="1.8"/><circle cx="335" cy="315" r="2.2"/>
+    <circle cx="60" cy="640" r="1.8"/><circle cx="165" cy="575" r="2.1"/><circle cx="285" cy="650" r="2"/><circle cx="420" cy="590" r="2.2"/><circle cx="560" cy="660" r="1.8"/><circle cx="255" cy="470" r="1.7"/><circle cx="485" cy="455" r="1.9"/>
+    <circle cx="920" cy="185" r="1.8"/><circle cx="1040" cy="120" r="2.1"/><circle cx="1170" cy="205" r="2.2"/><circle cx="1280" cy="155" r="1.8"/><circle cx="1460" cy="245" r="2.1"/>
+    <circle cx="1105" cy="315" r="1.8"/><circle cx="1240" cy="335" r="2"/>
+    <circle cx="830" cy="675" r="1.8"/><circle cx="980" cy="600" r="2.2"/><circle cx="1115" cy="680" r="1.9"/><circle cx="1260" cy="610" r="2.1"/><circle cx="1450" cy="705" r="1.8"/><circle cx="1065" cy="480" r="1.7"/><circle cx="1340" cy="495" r="1.9"/>
+    <circle cx="640" cy="340" r="1.7"/><circle cx="760" cy="280" r="2"/><circle cx="890" cy="370" r="1.8"/><circle cx="1015" cy="310" r="2"/>
+    <circle cx="725" cy="520" r="1.8"/><circle cx="860" cy="450" r="2.1"/><circle cx="990" cy="535" r="1.8"/><circle cx="1140" cy="470" r="2"/>
+  </g>
+
+  <!-- Particles -->
+  <g fill="#D9F4FF" opacity="0.18">
+    <circle cx="108" cy="80" r="1"/><circle cx="260" cy="95" r="1.1"/><circle cx="442" cy="58" r="0.9"/><circle cx="645" cy="118" r="1.1"/><circle cx="790" cy="80" r="0.9"/><circle cx="980" cy="65" r="1"/><circle cx="1185" cy="82" r="0.8"/><circle cx="1405" cy="95" r="1.1"/>
+    <circle cx="122" cy="355" r="1.1"/><circle cx="300" cy="390" r="0.9"/><circle cx="520" cy="360" r="1"/><circle cx="690" cy="405" r="0.8"/><circle cx="815" cy="330" r="1"/><circle cx="1080" cy="390" r="1.1"/><circle cx="1330" cy="350" r="0.9"/><circle cx="1510" cy="385" r="1"/>
+    <circle cx="95" cy="805" r="1"/><circle cx="310" cy="830" r="1.1"/><circle cx="505" cy="800" r="0.8"/><circle cx="730" cy="790" r="1"/><circle cx="930" cy="825" r="1.1"/><circle cx="1160" cy="795" r="0.9"/><circle cx="1365" cy="835" r="1"/><circle cx="1520" cy="775" r="1.1"/>
+  </g>
+
+  <!-- Gentle vignette to keep text readable -->
+  <rect width="1600" height="900" fill="#061B35" opacity="0.18"/>
+</svg>
