@@ -1,6 +1,7 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useCallback, useState } from "react";
+import Turnstile from "../../components/Turnstile";
 
 type EstadoEnvio = "inicial" | "enviando" | "exito" | "error";
 
@@ -18,6 +19,11 @@ export default function ContactoPage() {
 
   const [estado, setEstado] = useState<EstadoEnvio>("inicial");
   const [respuesta, setRespuesta] = useState("");
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileResetKey, setTurnstileResetKey] = useState(0);
+  const actualizarTurnstileToken = useCallback((token: string) => {
+    setTurnstileToken(token);
+  }, []);
 
   async function enviarFormulario(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -40,6 +46,7 @@ export default function ContactoPage() {
           mensaje,
           sitioWeb,
           iniciadoEn,
+          turnstileToken,
         }),
       });
 
@@ -63,6 +70,8 @@ export default function ContactoPage() {
       setMensaje("");
       setSitioWeb("");
       setIniciadoEn(Date.now());
+      setTurnstileToken("");
+      setTurnstileResetKey((actual) => actual + 1);
     } catch (error) {
       setEstado("error");
 
@@ -217,10 +226,15 @@ export default function ContactoPage() {
             />
           </div>
 
+          <Turnstile
+            onToken={actualizarTurnstileToken}
+            resetKey={turnstileResetKey}
+          />
+
           <button
             className="btn-primary w-full disabled:cursor-not-allowed disabled:opacity-60"
             type="submit"
-            disabled={estado === "enviando"}
+            disabled={estado === "enviando" || !turnstileToken}
           >
             {estado === "enviando" ? "Enviando…" : "Enviar solicitud"}
           </button>
