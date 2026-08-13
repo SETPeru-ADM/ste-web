@@ -21,7 +21,7 @@ export default function Hero() {
           </p>
 
           <h1 className="mb-8 max-w-3xl text-4xl font-extrabold leading-[1.05] md:text-5xl lg:text-6xl">
-            Transformamos la Tecnología en Valor para tu Negocio
+            Transformamos la Tecnología en Valor para tu Negocio 2026
           </h1>
 
           <p className="mb-10 max-w-2xl text-lg leading-8 text-blue-100">
